@@ -55,17 +55,17 @@ lovelace:
       type: module
     - url: /local/hass-my_icons.js
       type: module
-    - url: /hacsfiles/clock-weather-card/clock-weather-card.js
+    - url: /local/community/clock-weather-card/clock-weather-card.js
       type: module
-    - url: /hacsfiles/config-template-card/config-template-card.js
+    - url: /local/community/config-template-card/config-template-card.js
       type: module
-    - url: /hacsfiles/lovelace-digital-clock/digital-clock.js
+    - url: /local/community/lovelace-digital-clock/digital-clock.js
       type: module
-    - url: /hacsfiles/lovelace-card-mod/card-mod.js
+    - url: /local/community/lovelace-card-mod/card-mod.js
       type: module
-    - url: /hacsfiles/atomic-calendar-revive/atomic-calendar-revive.js
+    - url: /local/community/atomic-calendar-revive/atomic-calendar-revive.js
       type: module
-    - url: /hacsfiles/lovelace-xiaomi-vacuum-map-card/xiaomi-vacuum-map-card.js
+    - url: /local/community/lovelace-xiaomi-vacuum-map-card/xiaomi-vacuum-map-card.js
       type: module
   # Add more dashboards
   dashboards:
