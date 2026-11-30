@@ -624,10 +624,10 @@ views:
             theme: clear
             entities:
             - type: state-icon
-              title: "Sandras Watch"
-              entity: device_tracker.apple_watch_for_a
+              title: "Sandras iPhone"
+              entity: device_tracker.a_iphone
             - type: state-icon
-              entity: sensor.apple_watch_for_a_battery
+              entity: sensor.a_iphone_battery_level
       - type: vertical-stack
         cards:
           # SMHI
@@ -836,7 +836,7 @@ views:
       - type: entities
         title: Printer
         entities:
-          - sensor.samsung_m2070_series
+          - sensor.canon_ts7400_series
   # Media tab
   - icon: mdi:music
     id: media

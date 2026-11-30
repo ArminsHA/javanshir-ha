@@ -15,3 +15,12 @@ ring_call_home:
     target:
       entity_id: switch.ring_call_home
   mode: single
+toggle_stairway_motion:
+  sequence:
+  - action: switch.toggle
+    metadata: {}
+    target:
+      entity_id: switch.stairway_sensor_motion_sensor_enabled
+    data: {}
+  alias: Toggle_stairway_motion
+  description: ''

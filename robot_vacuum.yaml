@@ -1,8 +1,7 @@
 type: custom:xiaomi-vacuum-map-card
-title: Roborock Vacuum Map Card
-preset_name: Live map
-entity: vacuum.roborock_s6
+vacuum_platform: Roborock
+entity: vacuum.saros_10r
 map_source:
-  image: image.roborock_s6_firstfloor
+  camera: image.saros_10r_entryfloor
 calibration_source:
   camera: true
