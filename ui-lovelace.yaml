@@ -387,18 +387,18 @@ views:
           #     top: 25%
           #     left: 85%
           #####################
-          ## Christmas-mode: add
-          - type: image
-            entity: switch.gastrum_uttag_socket_1
-            tap_action:
-              action: toggle
-            state_image:
-              "on": /local/Tree_on.png
-              "off": /local/Tree_off.png
-            style:
-              top: 50%
-              left: 83%
-              width: 6%
+          ## Christmas-mode: add NOT WORKING
+          # - type: image
+          #   entity: switch.gastrum_uttag_socket_1
+          #   tap_action:
+          #     action: toggle
+          #   state_image:
+          #     "on": /local/Tree_on.png
+          #     "off": /local/Tree_off.png
+          #   style:
+          #     top: 50%
+          #     left: 83%
+          #     width: 6%
           ####################
           - type: state-icon
             entity: light.smart_led_strip
