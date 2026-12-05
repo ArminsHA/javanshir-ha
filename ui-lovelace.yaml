@@ -374,7 +374,7 @@ views:
             tap_action:
               action: toggle
             style:
-              top: 55%
+              top: 50%
               left: 85%
           ######################
           ## Christmas-mode: remove
