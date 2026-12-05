@@ -171,7 +171,7 @@ views:
               color: "#00000"
               font-size: 65%
           - type:  state-icon
-            entity: switch.sovrum_1_switch_1
+            entity: switch.aron01
             tap_action:
               action: toggle
             style:
@@ -360,22 +360,25 @@ views:
             tap_action:
               action: toggle
             style:
-              top: 25%
-              left: 85%
+              top: 22%
+              left: 80.5%
+              transform: scale(0.80,0.80)
           - type: state-icon
             entity: switch.window
             tap_action:
               action: toggle
             style:
-              top: 35%
-              left: 85%
+              top: 32%
+              left: 80.5%
+              transform: scale(0.80,0.80)
           - type: state-icon
             entity: switch.cabinet
             tap_action:
               action: toggle
             style:
-              top: 50%
-              left: 85%
+              top: 47%
+              left: 80.5%
+              transform: scale(0.80,0.80)		
           ######################
           ## Christmas-mode: remove
           # - type: state-icon
@@ -535,8 +538,9 @@ views:
             tap_action:
               action: toggle
             style:
-              top: 10%
-              left: 85%
+              top: 7%
+              left: 80.5%
+              transform: scale(0.80,0.80)
           # Guest toa
           - type: state-icon
             entity: light.gast_toa_switch_1
