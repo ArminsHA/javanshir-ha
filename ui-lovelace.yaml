@@ -369,6 +369,13 @@ views:
             style:
               top: 35%
               left: 85%
+          - type: state-icon
+            entity: switch.cabinet
+            tap_action:
+              action: toggle
+            style:
+              top: 55%
+              left: 85%
           ######################
           ## Christmas-mode: remove
           # - type: state-icon
@@ -387,18 +394,18 @@ views:
           #     top: 25%
           #     left: 85%
           #####################
-          ## Christmas-mode: add NOT WORKING
-          # - type: image
-          #   entity: switch.gastrum_uttag_socket_1
-          #   tap_action:
-          #     action: toggle
-          #   state_image:
-          #     "on": /local/Tree_on.png
-          #     "off": /local/Tree_off.png
-          #   style:
-          #     top: 50%
-          #     left: 83%
-          #     width: 6%
+          ## Christmas-mode: add
+          - type: image
+            entity: light.twinkly_xmastree
+            tap_action:
+              action: toggle
+            state_image:
+              "on": /local/Tree_on.png
+              "off": /local/Tree_off.png
+            style:
+              top: 50%
+              left: 80%
+              width: 6%
           ####################
           - type: state-icon
             entity: light.smart_led_strip
@@ -522,6 +529,14 @@ views:
               left: 92%
               color: "#00000"
               font-size: 65%
+          ## Christmas-mode: add
+          - type: state-icon
+            entity: light.basement_plug_1
+            tap_action:
+              action: toggle
+            style:
+              top: 10%
+              left: 85%
           # Guest toa
           - type: state-icon
             entity: light.gast_toa_switch_1
